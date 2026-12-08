@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Алексей Ласыгин — портфолио</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top">Портфолио</a>
+      <nav class="nav">
+        <a href="#about">Обо мне</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>Алексей Ласыгин</h1>
+          <p>Студент НИТУ МИСИС, менеджер проектов. Организую мероприятия и развиваю IT-продукты.</p>
+          <button class="btn" id="themeBtn" type="button">Сменить тему</button>
+        </div>
+        <img class="hero__photo" src="images/photo.jpg" alt="Фотография автора" width="320" height="320">
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2>Обо мне</h2>
+        <p>
+          Учусь по направлению «Прикладная информатика», работаю с командами
+          и мероприятиями, изучаю веб-разработку на Python и Django.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <h2>Проекты</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Блогикум</h3>
+            <p>Учебный блог на Django: лента публикаций, страница поста, категории.</p>
+          </article>
+          <article class="card">
+            <h3>Организация мероприятий</h3>
+            <p>Международные и волонтёрские события с фокусом на доступность.</p>
+          </article>
+          <article class="card">
+            <h3>Лабораторные работы</h3>
+            <p>Учебные проекты по программированию и анализу данных.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <h2>Контакты</h2>
+        <p>Почта: <a href="mailto:lasyginaleksey@gmail.com">lasyginaleksey@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Алексей Ласыгин</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
